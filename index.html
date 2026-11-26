@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Dyl — the song and the present</title>
+<meta name="description" content="Dyl. I made you a birthday song and an instrumental for your sets, and I built you a website because I'm financially fucked. 150 BPM Melbourne Dylan techno. Play it loud.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://zanzietattoos-bit.github.io/dyl/">
+<meta property="og:type" content="music.song">
+<meta property="og:site_name" content="Happy Birthday Dyl">
+<meta property="og:title" content="Happy Birthday Dyl — the song and the present">
+<meta property="og:description" content="150 BPM Melbourne Dylan techno. A birthday song, plus an instrumental for your sets. I built this because I'm broke.">
+<meta property="og:url" content="https://zanzietattoos-bit.github.io/dyl/">
+<meta property="og:image" content="https://zanzietattoos-bit.github.io/dyl/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neon rave flyer of Melbourne: a green and yellow W-class tram in front of Flinders Street Station, Eureka Tower with its gold crown, the Arts Centre spire, speaker stacks and a crowd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Happy Birthday Dyl — the song and the present">
+<meta name="twitter:description" content="150 BPM Melbourne Dylan techno. A birthday song, plus an instrumental for your sets.">
+<meta name="twitter:image" content="https://zanzietattoos-bit.github.io/dyl/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='32' y='46' font-size='40' font-family='Impact,sans-serif' text-anchor='middle' fill='%23c8ff00'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Anton";src:url(fonts/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Space Mono";font-weight:700;src:url(fonts/spacemono-bold.woff2) format("woff2");font-display:swap}
+:root{--lime:#c8ff00;--pink:#ff2896;--orange:#ff7a00;--ink:#0a0a0a;--paper:#f4f1e8;--pulse:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:"Space Mono",ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-size:16px;line-height:1.5;overflow-x:hidden;
+ background-image:radial-gradient(rgba(255,40,150,.16) 1.2px,transparent 1.4px);background-size:14px 14px}
+.display{font-family:"Anton",Impact,"Haettenschweiler","Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--lime);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--lime);color:var(--ink);padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+.marquee{background:var(--lime);color:var(--ink);border-block:4px solid var(--ink);overflow:hidden;white-space:nowrap;font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em}
+.marquee__track{display:inline-flex;gap:2rem;padding:.55rem 0;animation:slide 38s linear infinite;will-change:transform}
+.marquee__track span{flex:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+.hero{position:relative;max-width:1100px;margin:0 auto;padding:2.2rem 1.1rem 1rem;display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:center}
+@media(min-width:860px){.hero{grid-template-columns:1.05fr .95fr;padding-top:3rem}}
+.kicker{display:inline-block;background:var(--pink);color:var(--ink);padding:.25rem .7rem;transform:rotate(-2deg);text-transform:uppercase;letter-spacing:.1em;font-size:.85rem;margin-bottom:1rem;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--lime)}
+h1{font-size:clamp(4.4rem,18vw,9.2rem);color:var(--paper);text-shadow:5px 5px 0 var(--pink)}
+h1 .dyl{display:block;color:var(--lime);font-size:1.55em;text-shadow:6px 6px 0 var(--pink);line-height:.85}
+.tag{margin-top:1.1rem;font-size:1.05rem;max-width:36ch}
+.tag b{background:var(--lime);color:var(--ink);padding:0 .3rem}
+.cover{position:relative;border:5px solid var(--lime);box-shadow:10px 10px 0 var(--pink);transform:rotate(1.6deg) scale(calc(1 + var(--pulse)*.025));background:#000;max-width:520px;width:100%;justify-self:center}
+.cover img{display:block;width:100%;height:auto;aspect-ratio:1/1;filter:saturate(calc(1 + var(--pulse)*.35))}
+.cover figcaption{position:absolute;left:-8px;bottom:-14px;background:var(--ink);color:var(--lime);border:3px solid var(--lime);padding:.2rem .7rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;transform:rotate(-3deg)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.1rem}
+.player{margin:2rem auto 0;background:#000;border:5px solid var(--lime);box-shadow:10px 10px 0 var(--pink);padding:1.1rem;position:relative}
+.tracks{display:grid;grid-template-columns:1fr;gap:.6rem;margin-bottom:1rem}
+@media(min-width:640px){.tracks{grid-template-columns:1fr 1fr}}
+.tracks button{font:inherit;text-align:left;cursor:pointer;background:transparent;color:var(--paper);border:3px solid #444;padding:.7rem .8rem;text-transform:uppercase;letter-spacing:.04em}
+.tracks button .n{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:1.35rem;display:block;letter-spacing:.02em}
+.tracks button small{display:block;font-size:.72rem;letter-spacing:.08em;color:#b0b0b0;margin-top:.15rem;text-transform:uppercase}
+.tracks button[aria-selected="true"]{border-color:var(--lime);background:var(--lime);color:var(--ink);box-shadow:4px 4px 0 var(--pink)}
+.tracks button[aria-selected="true"] small{color:var(--ink)}
+.player__top{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.play{flex:none;width:92px;height:92px;border-radius:50%;border:5px solid var(--ink);background:var(--lime);color:var(--ink);cursor:pointer;display:grid;place-items:center;box-shadow:5px 5px 0 var(--pink);transition:transform .08s}
+.play:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--pink)}
+.play svg{width:42px;height:42px;fill:currentColor}
+.play .i-pause{display:none}
+.player.is-playing .play .i-play{display:none}
+.player.is-playing .play .i-pause{display:block}
+.now{flex:1;min-width:200px}
+.now .t{font-size:clamp(1.5rem,5vw,2.4rem);color:var(--paper)}
+.now .s{font-size:.8rem;color:var(--lime);text-transform:uppercase;letter-spacing:.1em}
+.time{font-size:1.15rem;color:var(--lime);font-variant-numeric:tabular-nums;white-space:nowrap}
+.viz{display:block;width:100%;height:120px;margin-top:1rem;background:#050505;border:3px solid #222}
+.wave{position:relative;margin-top:.7rem;height:84px;cursor:pointer;touch-action:none;border:3px solid #222;background:#050505}
+.wave canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ctrls{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.9rem;align-items:center;font-size:.85rem}
+.chip{background:transparent;color:var(--paper);border:3px solid var(--paper);padding:.3rem .8rem;font:inherit;text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+.vol{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.vol input{accent-color:var(--lime);width:120px}
+.hint{font-size:.78rem;color:#9a9a9a;margin-top:.6rem}
+.status{font-size:.8rem;color:var(--orange);min-height:1.2em;margin-top:.4rem}
+.endprompt{display:none;margin-top:1rem;background:var(--pink);color:var(--ink);border:4px solid var(--ink);padding:1rem;box-shadow:5px 5px 0 var(--lime)}
+.endprompt.is-on{display:block}
+.endprompt p{margin-bottom:.6rem}
+.endprompt button{font:inherit;font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.35rem;background:var(--ink);color:var(--lime);border:3px solid var(--ink);padding:.55rem .9rem;cursor:pointer;letter-spacing:.02em}
+.cta{display:grid;gap:1rem;margin-top:1.6rem}
+@media(min-width:640px){.cta{grid-template-columns:1fr 1fr}}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;text-align:center;text-decoration:none;cursor:pointer;font:inherit;border:5px solid var(--ink);padding:1.1rem 1rem;text-transform:uppercase;transition:transform .08s,box-shadow .08s}
+.btn .display{font-size:clamp(1.5rem,5.5vw,2.3rem)}
+.btn small{font-size:.78rem;letter-spacing:.06em}
+.btn--dl{background:var(--lime);color:var(--ink);box-shadow:7px 7px 0 var(--pink)}
+.btn--send{background:var(--pink);color:var(--ink);box-shadow:7px 7px 0 var(--lime)}
+.btn:hover{transform:translate(-2px,-2px)}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+.sms{display:inline-block;margin-top:.7rem;font-size:.85rem;color:var(--lime)}
+section{margin-top:3.2rem}
+h2{font-size:clamp(2.2rem,8vw,4.4rem);color:var(--lime);text-shadow:4px 4px 0 var(--pink);margin-bottom:1.1rem}
+.card{background:var(--paper);color:var(--ink);border:5px solid var(--ink);box-shadow:9px 9px 0 var(--orange);padding:1.4rem 1.3rem;transform:rotate(-.7deg)}
+.card p{margin-bottom:.9rem;max-width:60ch}
+.card p:last-child{margin-bottom:0}
+.card .sig{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.5rem;color:var(--pink);-webkit-text-stroke:1px var(--ink)}
+.card .ps{font-size:.88rem;border-top:3px dashed var(--ink);padding-top:.8rem;margin-top:1rem}
+#lyrics{margin-top:1.4rem;border:4px solid var(--lime);background:#000}
+#lyrics summary{cursor:pointer;list-style:none;padding:1rem 1.1rem;color:var(--lime);font-size:clamp(1.6rem,6vw,2.4rem)}
+#lyrics summary::-webkit-details-marker{display:none}
+#lyrics summary::after{content:" +";font-family:"Anton",Impact,sans-serif}
+#lyrics[open] summary::after{content:" –"}
+#lyrics pre{white-space:pre-wrap;padding:0 1.1rem 1.3rem;font:inherit;font-size:.92rem;line-height:1.55;color:var(--paper);max-width:70ch}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+@media(min-width:760px){.specs{grid-template-columns:repeat(4,1fr)}}
+.spec{border:4px solid var(--lime);padding:.8rem;background:#000}
+.spec .k{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--pink)}
+.spec .v{font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:2.2rem;line-height:1;color:var(--paper);margin-top:.2rem}
+.spec .v.sm{font-size:1.25rem;line-height:1.15;padding-top:.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tags li{list-style:none;border:3px solid var(--paper);padding:.15rem .6rem;font-size:.8rem;text-transform:uppercase}
+.tags li:nth-child(3n+1){border-color:var(--lime);color:var(--lime)}
+.tags li:nth-child(3n+2){border-color:var(--pink);color:var(--pink)}
+.fx{margin-top:1.4rem;border:4px dashed var(--orange);padding:1rem 1.1rem;background:rgba(255,122,0,.07)}
+.fx h3{font-size:1.5rem;color:var(--orange)}
+.fx ul{margin-top:.5rem;padding-left:1.2rem}
+.fx li{margin:.2rem 0}
+footer{margin-top:3.6rem;background:var(--lime);color:var(--ink);border-top:6px solid var(--ink);padding:1.6rem 1.1rem 2.4rem;text-align:center}
+footer .display{font-size:clamp(1.8rem,6vw,3rem)}
+footer p{margin-top:.6rem;font-size:.9rem}
+footer .tiny{font-size:.75rem;opacity:.75}
+.toast{position:fixed;left:50%;bottom:1.2rem;transform:translate(-50%,160%);opacity:0;visibility:hidden;background:var(--ink);color:var(--lime);border:4px solid var(--lime);padding:.7rem 1.1rem;z-index:50;max-width:92vw;text-align:center;transition:transform .25s,opacity .25s,visibility .25s}
+.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:520px){.play{width:76px;height:76px}.vol{margin-left:0}.card{transform:none}.cover{transform:none}}
+@media(hover:none){.hint{display:none}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .marquee__track{animation:none}
+ .cover{transform:rotate(1.6deg)!important}
+ .cover img{filter:none!important}
+ .toast,.btn,.play{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#player">Skip to the track</a>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+<span>★ Happy birthday Dyl ★ 150 BPM ★ Melbourne Dylan techno ★ Made for your sets ★ Play it loud ★</span><span>★ Happy birthday Dyl ★ 150 BPM ★ Melbourne Dylan techno ★ Made for your sets ★ Play it loud ★</span><span>★ Happy birthday Dyl ★ 150 BPM ★ Melbourne Dylan techno ★ Made for your sets ★ Play it loud ★</span><span>★ Happy birthday Dyl ★ 150 BPM ★ Melbourne Dylan techno ★ Made for your sets ★ Play it loud ★</span>
+</div></div>
+
+<header class="hero">
+  <div>
+    <p class="kicker">A present. Not a card. Not a parcel.</p>
+    <h1 class="display">Happy birthday <span class="dyl">Dyl</span></h1>
+    <p class="tag">I'd have bought you something but I'm <b>financially fucked</b>. So I made you a banger and built you a website. Lucky bastard.</p>
+  </div>
+  <figure class="cover">
+    <img src="img/cover.jpg" width="1024" height="1024" alt="Neon rave flyer of Melbourne: a green and yellow W-class tram in front of Flinders Street Station, Eureka Tower with its gold crown, the Arts Centre spire, speaker stacks and a crowd with hands up">
+    <figcaption>Dylan techno · 150 BPM</figcaption>
+  </figure>
+</header>
+
+<main class="wrap">
+  <div class="player" id="player" role="group" aria-label="Happy Birthday Dyl audio player">
+    <div class="tracks" role="tablist" aria-label="Choose a track">
+      <button type="button" role="tab" id="tab-vocal" aria-selected="true" data-track="vocal">
+        <span class="n">The birthday song</span>
+        <small>sung by me · 3:19</small>
+      </button>
+      <button type="button" role="tab" id="tab-inst" aria-selected="false" data-track="inst">
+        <span class="n">The present</span>
+        <small>instrumental for your sets · 3:33</small>
+      </button>
+    </div>
+    <div class="player__top">
+      <button class="play" id="play" type="button" aria-label="Play">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l14-8z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+      </button>
+      <div class="now">
+        <div class="t display" id="nowtitle">Happy Birthday Dyl</div>
+        <div class="s" id="nowsub">The birthday song, sung by me</div>
+      </div>
+      <div class="time" id="time" aria-live="off">0:00 / 3:19</div>
+    </div>
+    <canvas class="viz" id="viz" aria-hidden="true"></canvas>
+    <div class="wave" id="wave" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="199" aria-valuenow="0" aria-valuetext="0:00">
+      <canvas id="wavec"></canvas>
+    </div>
+    <div class="ctrls">
+      <button class="chip" id="loop" type="button" aria-pressed="false">Loop it</button>
+      <label class="vol"><span>Vol</span><input id="vol" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume"></label>
+    </div>
+    <p class="hint">Space = play / pause · ← → = skip 5s · tap the waveform to jump</p>
+    <p class="status" id="status" role="status"></p>
+    <div class="endprompt" id="endprompt">
+      <p>That's the birthday song.</p>
+      <button type="button" id="playpresent">Play the instrumental — the present for your sets</button>
+    </div>
+    <audio id="audio" preload="metadata" src="audio/happy-birthday-dyl-vocal.mp3"></audio>
+  </div>
+
+  <div class="cta">
+    <a class="btn btn--dl" id="dl" href="audio/happy-birthday-dyl-vocal.mp3" download="Happy Birthday Dyl (Vocal).mp3">
+      <span class="display">Download the track</span>
+      <small id="dlmeta">MP3 · 320 kbps · the birthday song</small>
+    </a>
+    <button class="btn btn--send" id="share" type="button">
+      <span class="display">Send this to Dyl</span>
+      <small>Opens your share sheet (or copies the link)</small>
+    </button>
+  </div>
+  <p><a class="sms" id="sms" href="#">…or text it straight to him ↗</a></p>
+
+  <details id="lyrics">
+    <summary class="display">Lyrics</summary>
+    <pre>[Intro - Sincere spoken Australian male]
+Dylan.
+On this very special day,
+I&#x27;d like to formally acknowledge
+What a tremendous fucking unit you are.
+
+[Verse 1]
+Another year older, no wiser at all
+Still answering nobody, still missing my calls
+May your pokies pay out and your bedroom stay busy
+May your bank account grow and your mornings be dizzy
+
+May your roots be plentiful, your rejections few
+May the universe finally shout you a brew
+May every bastard know when you walk through the door
+There&#x27;s a certified legend they should all applaud
+
+[Chorus - Massive euphoric singalong]
+Happy birthday, you beautiful cunt
+May you win big tonight and get everything you want
+From Melbourne town to the Geelong coast
+You&#x27;re the stupid motherfucker that I love the most
+
+Happy birthday, you magnificent prick
+May your multis come through and your love life be sick
+I&#x27;d buy you a present but I&#x27;m financially fucked
+So I built you a website, you lucky little cunt
+
+[Verse 2]
+Now traditionally birthdays are about receiving
+But hear me out, I&#x27;ve developed some reasoning
+I spent my whole night making you this song
+So technically you&#x27;re the one that owes me one
+
+Eight-ball jokes and economically questionable schemes
+The M1 highway and a young man&#x27;s dreams
+Forget the parcel, just get down to Geelong
+It&#x27;s been too fucking long, brother, come along
+
+[Breakdown - Emotional piano and spoken vocals]
+Nah, seriously though, mate.
+You&#x27;re a fucking legend.
+I love ya.
+And I know you love me.
+In a deeply heterosexual,
+Financially inconvenient sort of way.
+
+[Build]
+Everybody raise your glasses.
+Raise your standards.
+Actually, don&#x27;t worry about the second one.
+
+[Final Chorus - Huge festival drop]
+Happy birthday, you beautiful cunt
+May you win big tonight and get everything you want
+May the roots be mad and the good times long
+And may your GPS mysteriously say Geelong
+
+Happy birthday, you magnificent prick
+Here&#x27;s another year of being God&#x27;s favourite dick
+Whatever goes right, whatever goes wrong
+You&#x27;ve got a brother down here who&#x27;ll always sing your song
+
+[Outro - Spoken]
+Love ya, Dylan.
+Happy fucking birthday.
+
+Also, this website wasn&#x27;t free.
+
+[Pause]
+
+Emotionally, I mean.
+</pre>
+  </details>
+
+  <section aria-labelledby="msg">
+    <h2 class="display" id="msg">A word from me</h2>
+    <div class="card">
+      <p>Dyl.</p>
+      <p>On this very special day, I'd like to formally acknowledge what a tremendous fucking unit you are.</p>
+      <p>Traditionally birthdays are about receiving. But hear me out: I spent the night making you a song, so technically you're the one who owes me one.</p>
+      <p>May your pokies pay out. May your multis come through. May your roots be plentiful and your rejections few. May your GPS mysteriously say Geelong.</p>
+      <p>Nah, seriously though, mate. You're a legend. I love ya.</p>
+      <p class="sig">— Your mate</p>
+      <p class="ps">P.S. This website wasn't free. Emotionally, I mean.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="info">
+    <h2 class="display" id="info">Track info</h2>
+    <div class="specs">
+      <div class="spec"><div class="k">Tempo</div><div class="v">150 BPM</div></div>
+      <div class="spec"><div class="k">Birthday song</div><div class="v">3:19</div></div>
+      <div class="spec"><div class="k">Instrumental</div><div class="v">3:33</div></div>
+      <div class="spec"><div class="k">Made</div><div class="v sm">In Suno, for Dyl's sets</div></div>
+    </div>
+    <ul class="tags" aria-label="Style tags">
+      <li>Melbourne Dylan techno</li><li>Jungle breaks</li><li>Revs nightclub hard bounce</li><li>Filthy rolling bass</li><li>Hoover stabs</li><li>Piano breakdown</li>
+    </ul>
+    <div class="fx">
+      <h3 class="display">Warning: may cause</h3>
+      <ul>
+        <li>Sudden urges to drive to Geelong</li>
+        <li>Multis coming through</li>
+        <li>Eight-ball jokes, economically questionable schemes</li>
+        <li>Everyone raising their glasses (standards optional)</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="display">I made this for Dyl.</p>
+  <p>Produced in Suno.</p>
+  <p class="tiny">Unlisted link. Not for the algorithm. Don't post it, just play it loud.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+var TRACKS={
+  vocal:{src:"audio/happy-birthday-dyl-vocal.mp3",peaks:[39, 44, 44, 46, 49, 46, 49, 43, 41, 36, 47, 43, 35, 46, 38, 33, 42, 40, 49, 54, 53, 58, 61, 54, 55, 61, 56, 59, 53, 49, 48, 52, 52, 55, 54, 56, 57, 55, 54, 52, 49, 48, 55, 54, 52, 53, 55, 50, 58, 56, 51, 57, 52, 57, 49, 56, 53, 51, 51, 51, 47, 81, 82, 83, 80, 75, 74, 72, 76, 74, 74, 64, 59, 58, 71, 79, 73, 75, 72, 73, 72, 69, 68, 52, 57, 53, 44, 71, 73, 74, 75, 71, 68, 67, 69, 65, 65, 61, 66, 56, 62, 66, 57, 49, 62, 60, 56, 57, 65, 65, 67, 63, 54, 56, 52, 59, 51, 55, 51, 39, 55, 49, 56, 53, 52, 46, 48, 73, 71, 68, 74, 73, 76, 81, 83, 76, 80, 71, 64, 61, 91, 95, 91, 97, 92, 92, 93, 90, 92, 92, 83, 63, 69, 83, 93, 91, 90, 94, 91, 91, 92, 92, 93, 86, 69, 69, 66, 55, 56, 63, 56, 51, 54, 69, 62, 56, 57, 60, 59, 81, 97, 97, 100, 98, 97, 98, 99, 100, 100, 100, 94, 96, 99, 88, 52, 48, 94, 100, 57, 18],fallback:199,title:"Happy Birthday Dyl",sub:"The birthday song, sung by me",dl:"Happy Birthday Dyl (Vocal).mp3",meta:"MP3 · 320 kbps · the birthday song"},
+  inst:{src:"audio/happy-birthday-dyl.mp3",peaks:[48, 55, 59, 56, 54, 56, 52, 57, 59, 57, 58, 57, 58, 58, 56, 55, 58, 57, 59, 59, 59, 57, 54, 58, 81, 80, 79, 80, 80, 77, 79, 80, 78, 74, 70, 53, 51, 50, 50, 50, 52, 53, 83, 80, 82, 83, 80, 83, 82, 79, 81, 82, 73, 52, 82, 82, 81, 82, 77, 79, 80, 78, 80, 72, 71, 55, 82, 80, 82, 82, 80, 82, 82, 79, 82, 82, 79, 80, 66, 56, 57, 54, 56, 56, 56, 58, 55, 55, 56, 53, 57, 62, 62, 61, 61, 63, 63, 62, 62, 64, 65, 63, 88, 87, 87, 88, 87, 87, 89, 89, 91, 91, 89, 60, 92, 92, 92, 92, 93, 93, 92, 92, 93, 92, 89, 60, 60, 55, 55, 54, 55, 55, 70, 63, 61, 64, 63, 63, 68, 69, 69, 72, 70, 70, 78, 74, 75, 74, 75, 77, 85, 88, 87, 86, 87, 87, 76, 68, 69, 72, 70, 50, 93, 92, 93, 94, 92, 93, 92, 91, 93, 93, 89, 69, 93, 90, 93, 94, 92, 95, 94, 90, 94, 95, 90, 74, 98, 98, 98, 97, 97, 98, 96, 95, 96, 100, 98, 48, 99, 14],fallback:213,title:"Happy Birthday Dyl",sub:"The present: instrumental for your sets",dl:"Happy Birthday Dyl (Instrumental).mp3",meta:"MP3 · 320 kbps · instrumental for your sets"}
+};
+var SHARE_TEXT="Dyl. Happy birthday, legend. I made you a 150 BPM birthday song and an instrumental for your sets, and I built you a website because I'm broke. Play it loud:";
+var $=function(id){return document.getElementById(id)};
+var audio=$("audio"),player=$("player"),playBtn=$("play"),timeEl=$("time"),wave=$("wave"),wavec=$("wavec"),viz=$("viz"),statusEl=$("status"),toastEl=$("toast"),endprompt=$("endprompt");
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var C={lime:"#c8ff00",pink:"#ff2896",orange:"#ff7a00",dim:"#3a3a3a"};
+var current="vocal";
+function peaks(){return TRACKS[current].peaks}
+function dur(){return isFinite(audio.duration)&&audio.duration>0?audio.duration:TRACKS[current].fallback}
+function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+("0"+(s%60)).slice(-2)}
+function say(t){statusEl.textContent=t||""}
+var tt;function toast(t){toastEl.textContent=t;toastEl.classList.add("show");clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove("show")},2600)}
+
+function sizeCanvas(c){var r=c.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);c.width=Math.round(r.width*d);c.height=Math.round(r.height*d);return d}
+function drawWave(){
+  var d=sizeCanvas(wavec),w=wavec.width,h=wavec.height,x=wavec.getContext("2d");
+  x.clearRect(0,0,w,h);
+  var P=peaks(),n=P.length,bw=w/n,prog=(audio.currentTime||0)/dur();
+  for(var i=0;i<n;i++){
+    var bh=Math.max(3*d,P[i]/100*(h-8*d));
+    x.fillStyle=(i/n<prog)?C.lime:C.dim;
+    x.fillRect(i*bw+bw*.15,(h-bh)/2,bw*.7,bh);
+  }
+  x.fillStyle=C.pink;x.fillRect(Math.min(w-3*d,prog*w),0,3*d,h);
+}
+function updateTime(){
+  timeEl.textContent=fmt(audio.currentTime)+" / "+fmt(dur());
+  wave.setAttribute("aria-valuenow",Math.floor(audio.currentTime||0));
+  wave.setAttribute("aria-valuemax",Math.floor(dur()));
+  wave.setAttribute("aria-valuetext",fmt(audio.currentTime));
+  drawWave();
+}
+
+var ctx=null,analyser=null,freq=null,raf=0,pulse=0,bars=48,smooth=new Array(bars).fill(0);
+function initAudio(){
+  if(ctx||reduce)return;
+  try{
+    var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+    ctx=new AC();
+    var src=ctx.createMediaElementSource(audio);
+    analyser=ctx.createAnalyser();analyser.fftSize=1024;analyser.smoothingTimeConstant=.82;
+    src.connect(analyser);analyser.connect(ctx.destination);
+    freq=new Uint8Array(analyser.frequencyBinCount);
+  }catch(e){ctx=null;analyser=null}
+}
+function drawViz(){
+  var d=sizeCanvas(viz),w=viz.width,h=viz.height,x=viz.getContext("2d");
+  x.clearRect(0,0,w,h);
+  var bw=w/bars,P=peaks();
+  if(analyser&&!audio.paused){analyser.getByteFrequencyData(freq)}
+  var low=0,playing=analyser&&!audio.paused;
+  for(var i=0;i<bars;i++){
+    var idx=Math.floor(Math.pow(i/bars,1.7)*(freq?freq.length*.75:0))+1;
+    var v=(freq&&playing)?freq[idx]/255:0;
+    smooth[i]+= (v-smooth[i])*(v>smooth[i]?.35:.08);
+    if(i<4)low+=smooth[i];
+    var bh=playing?Math.max(4*d,smooth[i]*h*.95):Math.max(4*d,(P[Math.floor(i/bars*P.length)]/100)*h*.22);
+    x.fillStyle=playing?((i%3===0)?C.pink:(i%3===1)?C.lime:C.orange):"#2a2a2a";
+    x.fillRect(i*bw+bw*.12,h-bh,bw*.76,bh);
+  }
+  pulse+= ((low/4)-pulse)*.08;
+  document.documentElement.style.setProperty("--pulse",Math.max(0,Math.min(1,(pulse-.35)*1.6)).toFixed(3));
+}
+function startLoop(){if(reduce||raf)return;raf=requestAnimationFrame(function loop(){drawViz();raf=requestAnimationFrame(loop)})}
+function stopLoop(){cancelAnimationFrame(raf);raf=0;smooth.fill(0);pulse=0;document.documentElement.style.setProperty("--pulse","0");drawViz()}
+
+function applyTrack(id,autoplay){
+  current=id;
+  var t=TRACKS[id];
+  endprompt.classList.remove("is-on");
+  $("nowtitle").textContent=t.title;
+  $("nowsub").textContent=t.sub;
+  $("dl").setAttribute("href",t.src);
+  $("dl").setAttribute("download",t.dl);
+  $("dlmeta").textContent=t.meta;
+  $("tab-vocal").setAttribute("aria-selected",id==="vocal"?"true":"false");
+  $("tab-inst").setAttribute("aria-selected",id==="inst"?"true":"false");
+  var keepVol=audio.volume,keepLoop=audio.loop,wasPlaying=!audio.paused;
+  audio.src=t.src;
+  audio.volume=keepVol;audio.loop=keepLoop;
+  updateTime();drawViz();
+  if(autoplay||wasPlaying){
+    initAudio();
+    if(ctx&&ctx.state==="suspended")ctx.resume();
+    var p=audio.play();
+    if(p&&p.catch)p.catch(function(){say("Couldn't start the audio. Tap play again, or use the download button.")});
+  }
+}
+$("tab-vocal").addEventListener("click",function(){applyTrack("vocal",false)});
+$("tab-inst").addEventListener("click",function(){applyTrack("inst",false)});
+$("playpresent").addEventListener("click",function(){applyTrack("inst",true)});
+
+function toggle(){
+  if(audio.paused){
+    initAudio();
+    if(ctx&&ctx.state==="suspended")ctx.resume();
+    var p=audio.play();
+    if(p&&p.catch)p.catch(function(){say("Couldn't start the audio. Tap play again, or use the download button.")});
+  }else audio.pause();
+}
+playBtn.addEventListener("click",toggle);
+audio.addEventListener("play",function(){player.classList.add("is-playing");playBtn.setAttribute("aria-label","Pause");say("");endprompt.classList.remove("is-on");startLoop()});
+audio.addEventListener("pause",function(){player.classList.remove("is-playing");playBtn.setAttribute("aria-label","Play");stopLoop()});
+audio.addEventListener("ended",function(){
+  player.classList.remove("is-playing");playBtn.setAttribute("aria-label","Play");stopLoop();
+  if(current==="vocal"&&!audio.loop) endprompt.classList.add("is-on");
+});
+audio.addEventListener("timeupdate",updateTime);
+audio.addEventListener("loadedmetadata",updateTime);
+audio.addEventListener("error",function(){say("Audio failed to load. Try the download button instead.")});
+audio.loop=false;
+$("loop").addEventListener("click",function(){audio.loop=!audio.loop;this.setAttribute("aria-pressed",audio.loop?"true":"false")});
+$("vol").addEventListener("input",function(){audio.volume=+this.value});
+
+function seekFrom(ev){var r=wave.getBoundingClientRect();var f=Math.max(0,Math.min(1,(ev.clientX-r.left)/r.width));audio.currentTime=f*dur();updateTime()}
+var dragging=false;
+wave.addEventListener("pointerdown",function(e){dragging=true;wave.setPointerCapture(e.pointerId);seekFrom(e)});
+wave.addEventListener("pointermove",function(e){if(dragging)seekFrom(e)});
+wave.addEventListener("pointerup",function(){dragging=false});
+wave.addEventListener("pointercancel",function(){dragging=false});
+wave.addEventListener("keydown",function(e){
+  if(e.key==="ArrowRight"){audio.currentTime=Math.min(dur(),audio.currentTime+5);e.preventDefault()}
+  else if(e.key==="ArrowLeft"){audio.currentTime=Math.max(0,audio.currentTime-5);e.preventDefault()}
+});
+document.addEventListener("keydown",function(e){
+  var t=e.target&&e.target.tagName;
+  if(e.code==="Space"&&t!=="INPUT"&&t!=="BUTTON"&&t!=="A"&&t!=="SUMMARY"){e.preventDefault();toggle()}
+});
+window.addEventListener("resize",function(){drawWave();if(!raf)drawViz()});
+
+function pageUrl(){return location.href.split("#")[0]}
+function copyText(t){
+  if(navigator.clipboard&&window.isSecureContext){return navigator.clipboard.writeText(t)}
+  return new Promise(function(res,rej){
+    var ta=document.createElement("textarea");ta.value=t;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;opacity:0;top:0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy")?res():rej()}catch(e){rej(e)}
+    document.body.removeChild(ta);
+  });
+}
+$("share").addEventListener("click",function(){
+  var url=pageUrl();
+  var data={title:"Happy Birthday Dyl",text:SHARE_TEXT,url:url};
+  if(navigator.share){
+    navigator.share(data).catch(function(e){if(e&&e.name==="AbortError")return;fallback()});
+  }else fallback();
+  function fallback(){
+    copyText(SHARE_TEXT+" "+url).then(function(){toast("Copied! Paste it into a text to Dyl.")},function(){window.prompt("Copy this and send it to Dyl:",SHARE_TEXT+" "+url)});
+  }
+});
+$("sms").addEventListener("click",function(e){
+  e.preventDefault();
+  location.href="sms:?&body="+encodeURIComponent(SHARE_TEXT+" "+pageUrl());
+});
+
+updateTime();drawViz();
+})();
+</script>
+</body>
+</html>
